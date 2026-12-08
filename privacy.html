@@ -65,9 +65,12 @@
     </p>
     <ul>
       <li>Your registration task queue (course codes, group codes, registration modes, and task status).</li>
-      <li>Extension preferences (retry interval, concurrency settings, active registration period ID, and UI theme).</li>
-      <li>Cached course schedule and passively learned course name lookup data.</li>
+      <li>Extension preferences (retry interval, configurable concurrency settings, active registration period ID, and UI theme).</li>
+      <li>Cached course schedule data and a local/additive course dictionary (<code>dynamicCourseDict</code>) learned passively or synced from official MyBK course listings.</li>
     </ul>
+    <p>
+      Optional diagnostic logs stay strictly in temporary in-memory session state and are never written to disk or transmitted externally.
+    </p>
 
     <h2>2. Direct Host Communication</h2>
     <p>
