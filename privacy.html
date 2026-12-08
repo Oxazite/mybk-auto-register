@@ -78,12 +78,11 @@
       <li><code>https://sso.hcmut.edu.vn/*</code> — solely to follow standard CAS Single Sign-On redirects when synchronizing an active MyBK DKMH session.</li>
     </ul>
 
-    <h2>3. Cookie Access</h2>
+    <h2>3. Session Cookies</h2>
     <p>
-      The extension uses <code>chrome.cookies</code> in a strictly read-only, passive manner to check the presence of
-      <code>JSESSIONID</code> (scoped to <code>mybk.hcmut.edu.vn/dkmh</code>) and <code>CASTGC</code>
-      (scoped to <code>sso.hcmut.edu.vn/cas/</code>) so the UI can display accurate session readiness and automatically
-      dismiss login prompts once you sign in. Cookie values are never stored, logged, or transmitted anywhere outside standard browser requests to HCMUT.
+      Standard browser session cookies are handled natively by Chrome for direct requests to
+      <code>https://mybk.hcmut.edu.vn/*</code> and <code>https://sso.hcmut.edu.vn/*</code>. The extension
+      never accesses, reads, stores, or transmits cookie values via any cookies API.
     </p>
 
     <h2>4. Zero Third-Party Sharing or Tracking</h2>
