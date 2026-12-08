@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>myBK Auto Register</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #38bdf8;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    .subtitle { color: var(--muted); margin-bottom: 1.5rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.75rem; }
+    a { color: var(--accent); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>myBK Auto Register</h1>
+    <p class="subtitle">
+      Chrome Manifest V3 extension for streamlined HCMUT MyBK course registration.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li><strong>Registration Queue:</strong> Supports new registration, group switching, cancel-and-register, and course cancellation with staggered retries and priority fallback handling.</li>
+      <li><strong>Smart Schedule Planner:</strong> Interactive weekly timetable grid with week-mask conflict checks, candidate group previews, and one-click queue insertion.</li>
+      <li><strong>Course &amp; Group Lookup:</strong> Fast local course dictionary and live MyBK group schedule search.</li>
+      <li><strong>Convenience &amp; SSO Sync:</strong> Passive cookie-based session status detection, lazy single-flight CAS SSO synchronization, desktop notifications, and dark/light themes.</li>
+    </ul>
+
+    <p>
+      <a href="./privacy.html">Privacy Policy</a>
+    </p>
+  </main>
+</body>
+</html>
