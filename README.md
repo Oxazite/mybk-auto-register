@@ -4,10 +4,9 @@ Chrome Manifest V3 extension for streamlined HCMUT MyBK course registration.
 
 ## Key Features
 
-- **Registration Queue:** Supports new registration, group switching, cancel-and-register, and course cancellation with staggered retries and priority fallback handling.
-- **Smart Schedule Planner:** Interactive weekly timetable grid with week-mask conflict checks, candidate group previews, and one-click queue insertion.
-- **Course & Group Lookup:** Fast local course dictionary and live MyBK group schedule search.
-- **Convenience & SSO Sync:** Passive cookie-based session status detection, lazy single-flight CAS SSO synchronization, desktop notifications, and dark/light themes.
+- **Registration Queue:** Supports new registration, group switching, cancel-and-register, and course cancellation with staggered retries (strict 1–3 concurrency cap) and priority fallback handling.
+- **Smart Schedule Planner & Course Lookup:** Interactive weekly timetable grid with live MyBK course/group search, passively learned course name caching, week-mask conflict checks, candidate group previews, and one-click queue insertion.
+- **Zero-Probe CAS Sync & Clean UX:** Lazy single-flight CAS SSO session synchronization, desktop notifications, popout window mode, dark/light themes, zero page injection, and zero personal information collected.
 
 ## Privacy Policy
 

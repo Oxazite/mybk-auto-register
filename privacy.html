@@ -66,7 +66,7 @@
     <ul>
       <li>Your registration task queue (course codes, group codes, registration modes, and task status).</li>
       <li>Extension preferences (retry interval, concurrency settings, active registration period ID, and UI theme).</li>
-      <li>Cached course schedule/dictionary lookup data and local diagnostic logs.</li>
+      <li>Cached course schedule and passively learned course name lookup data.</li>
     </ul>
 
     <h2>2. Direct Host Communication</h2>
@@ -77,6 +77,9 @@
       <li><code>https://mybk.hcmut.edu.vn/*</code> — to read registration periods, course/group availability, your registration receipt, and submit user-configured registration actions.</li>
       <li><code>https://sso.hcmut.edu.vn/*</code> — solely to follow standard CAS Single Sign-On redirects when synchronizing an active MyBK DKMH session.</li>
     </ul>
+    <p>
+      The extension does not inject content scripts into any webpage; all requests run from the extension's background service worker and dashboard page.
+    </p>
 
     <h2>3. Session Cookies</h2>
     <p>
